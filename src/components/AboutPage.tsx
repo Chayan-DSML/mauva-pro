@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { ArrowLeft } from 'lucide-react';
-import logo from '@/assets/mauva-logo.png';
+import logo from '@/assets/mauvalogo_page.jpg';
 
 interface AboutPageProps {
   onBack: () => void;
